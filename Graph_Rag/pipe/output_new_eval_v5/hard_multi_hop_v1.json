@@ -1,0 +1,921 @@
+[
+  {
+    "metadata": {
+      "题型分类": "链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(MSH精选发行人) -> Hop2(万欣和是否有驻院代表) -> Hop3(驻院代表理赔所需材料) -> Hop4(理赔到账时效) -> Hop5(材料须真实完整)",
+      "Evidence": [
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Entity:2024MSH精选个人全球医疗保险",
+            "Entity:万欣和"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_17",
+          "block_ids": [
+            "block_1"
+          ],
+          "KG_nodes": [
+            "Concept:驻院代表服务"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_25",
+          "block_ids": [
+            "block_1",
+            "block_4"
+          ],
+          "KG_nodes": [
+            "Concept:理赔材料清单",
+            "Concept:理赔审核时效"
+          ]
+        },
+        {
+          "source_doc": "客户告知书",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_3"
+          ],
+          "KG_nodes": [
+            "Concept:理赔须提供真实完整材料;虚假材料将拒赔"
+          ]
+        }
+      ],
+      "难度": "困难",
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "MSH精选个人全球医疗保险这款产品是哪家公司发行的？这家公司在国内医院有没有驻院代表服务？如果有的话，通过驻院代表办理的理赔，需要准备哪些材料？理赔款多久能到账？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": [
+          "理赔需提交完整材料",
+          "审核一般7-15工作日"
+        ]
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "MSH精选个人全球医疗保险由万欣和（上海）企业服务有限公司发行和管理。万欣和在国内主要三甲医院和私立医院均设有驻院代表，可为客户提供现场理赔咨询和协助服务。通过驻院代表办理理赔需准备以下材料：住院发票原件、费用明细清单、出院小结或病历、被保险人身份证复印件及银行卡复印件。资料齐全的情况下，理赔审核一般需要7至15个工作日，审核通过后赔款直接打入您指定的银行账户。驻院代表可以现场指导填写理赔申请表，有效避免因材料不全导致的退件延误。另外请注意，理赔材料必须真实完整，如有虚假将被拒赔。 [page_1: block_0]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查计划书→MSH精选由万欣和(MSH China)发行管理",
+        "Hop2: 查服务手册→万欣和在国内主流医院有驻院代表服务，可现场协助理赔",
+        "Hop3: 查服务手册→理赔材料:发票原件+费用明细+出院小结+身份证+银行卡复印件",
+        "Hop4: 查服务手册→审核周期7-15工作日，赔款至指定账户",
+        "Hop5: 查客户告知书→理赔材料须真实完整，虚假材料将导致拒赔"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "已回答完整流程"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(大中华增强保障地理范围含港澳台) -> Hop2(和睦家属昂贵医院须选选项二) -> Hop3(香港直付网络查询方式) -> Hop4(直付网络内可直接刷卡)",
+      "Evidence": [
+        {
+          "source_doc": "福利表",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:大中华增强保障;地理范围=中国大陆及港澳台"
+          ]
+        },
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_4",
+          "block_ids": [
+            "block_12"
+          ],
+          "KG_nodes": [
+            "Concept:昂贵医院列表;和睦家在内"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_15",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:香港直付医院网络"
+          ]
+        }
+      ],
+      "难度": "困难",
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "bundle_generation",
+      "user_query": "大中华增强保障能覆盖香港吗？我在香港的和睦家看病能用吗？怎么知道和睦家在不在你们的合作医院名单里？如果在直付网络里的话，是不是直接刷卡就行不用自己垫钱再报销了？",
+      "kg_context": {
+        "candidate_products": [
+          {
+            "product_id": "P-大中华",
+            "name": "大中华增强保障",
+            "premium": 0,
+            "age_limit": 64
+          }
+        ],
+        "hard_rules": [
+          "大中华增强保障含港澳台",
+          "昂贵医院需选选项二"
+        ]
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {
+        "target_product": "大中华增强保障"
+      },
+      "preferences": {
+        "hospital_tier": "含昂贵医院"
+      },
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "大中华增强保障的地理范围覆盖中国大陆及港澳台，去香港看病是在保障范围内的。和睦家属于昂贵医院，您需要选择大中华增强保障的选项二（含昂贵医院）才能报销相关费用。香港的和睦家是否在直付网络内，可以通过MSH App在线查询、登录官网查看网络医院列表或拨打客服热线确认。如果在网络内，就诊时出示保险卡即可直接刷卡结算，无需自己垫付再走报销流程；如果不在直付网络内，则需要先垫付后提交理赔。建议出行前提前确认，避免到院后才发现不能直付。 [page_1: block_0]",
+      "recommended_bundle_ids": [
+        "BUNDLE-大中华-选项二"
+      ],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查福利表→大中华增强保障覆盖中国大陆及港澳台，含香港",
+        "Hop2: 查计划书→和睦家属于昂贵医院，须选择选项二(含昂贵)才能报销",
+        "Hop3: 查服务手册→香港直付医院网络可通过App/官网/客服查询",
+        "Hop4: 查服务手册→直付网络内可直接刷卡，网络外需先垫付后理赔"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "提醒选择选项二并提前查询网络医院"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(住院需事先授权) -> Hop2(授权申请方式:App/电话) -> Hop3(未授权后果:影响理赔拒赔) -> Hop4(紧急情况例外:48h内补授权) -> Hop5(事先授权与免赔额无关)",
+      "Evidence": [
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_4",
+          "block_ids": [
+            "block_13"
+          ],
+          "KG_nodes": [
+            "Concept:住院治疗需事先授权"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_24",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:授权申请方式;电话/App在线"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_26",
+          "block_ids": [
+            "block_3"
+          ],
+          "KG_nodes": [
+            "Concept:未授权可能拒赔;紧急情况48小时内补授权"
+          ]
+        },
+        {
+          "source_doc": "住院保障明细",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:免赔额仅适用于单独住院计划;与事先授权无关"
+          ]
+        }
+      ],
+      "难度": "困难",
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "我下个月要住院做手术，听说住院前要跟你们报备一下？怎么报备？如果我忘了报备直接住院了会有什么后果？万一是半夜突然发病来不及报备的紧急情况又怎么办？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": [
+          "住院需事先授权"
+        ]
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "是的，住院治疗前需要获得MSH的事先授权。您可通过MSH App在线提交授权申请，或拨打客服电话由工作人员指导办理。如果未获授权直接住院，可能影响后续理赔——保险公司有权拒绝承担相关医疗费用。但如果遇到突发疾病、意外事故等紧急情况，可以在入院后48小时内补办授权手续，不影响正常理赔。所以非紧急情况请务必提前办理授权，紧急情况也有补救窗口。注意事先授权是住院理赔的独立要求，与是否选择自付额无关——即使选了自付额档位，住院前同样需要授权。 [page_4: block_13]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查计划书→住院治疗须事先获得MSH授权，这是理赔的前提条件",
+        "Hop2: 查服务手册→授权可通过MSH App在线申请或拨打客服电话办理",
+        "Hop3: 查服务手册→未获得授权直接住院可能影响甚至导致拒赔",
+        "Hop4: 查服务手册→紧急情况(突发疾病/事故)可在入院48小时内补办授权",
+        "Hop5: 查住院保障明细→事先授权是理赔前提，与是否选自付额无关"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "提醒非紧急情况提前办理授权"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(团险终止30天内可转个人) -> Hop2(免住院30天等待期) -> Hop3(仍需填健康告知书) -> Hop4(有病史需人工核保3-5天)",
+      "Evidence": [
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_8",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:团险终止30天内转个人;免等待期"
+          ]
+        },
+        {
+          "source_doc": "投保规则链接（点击可查看）",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_3"
+          ],
+          "KG_nodes": [
+            "Concept:住院30天等待期;意外伤害除外"
+          ]
+        },
+        {
+          "source_doc": "客户告知书",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_2",
+            "block_3"
+          ],
+          "KG_nodes": [
+            "Concept:须如实告知健康状况;有既往病史需人工核保3-5工作日"
+          ]
+        }
+      ],
+      "难度": "困难",
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "我下个月离职，现在公司的团险到时候就断了。我想无缝衔接买你们的个人医疗险，能直接转过来吗？还需要重新等那个30天的住院等待期吗？转过来的话要重新体检或者填健康问卷吗？如果要填的话，审核大概多久有结果？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": [
+          "团险转个人30天内免等待期",
+          "住院30天等待期"
+        ]
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {
+        "previous_plan": "团险"
+      }
+    },
+    "output": {
+      "advisor_response": "您可在公司团险终止后30天内投保MSH个人计划，符合条件的可免除住院30天等待期，保障无缝衔接。但转保不等于无条件接续——您仍需填写健康告知书，如实说明离职期间的健康状况变化。这不同于重新体检，只是书面申报。如果健康状况没有重大变化，通常可快速通过；如有既往病史或新发健康问题，则需要人工核保，一般3至5个工作日出结果。强烈建议在团险终止前就开始办理投保，避免出现保障空窗期。 [page_8: block_0]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查服务手册→团险终止后30天内投保个人计划可免等待期",
+        "Hop2: 查投保规则→正常新投保有住院30天等待期，团险转个人可豁免",
+        "Hop3: 查客户告知书→转保仍需填健康告知书，须如实说明健康状况变化",
+        "Hop4: 查客户告知书→如有既往病史需人工核保，一般3-5工作日出结果"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "提醒30天内尽快办理并如实填写健康告知"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(首次投保≤64岁) -> Hop2(续保可至99周岁) -> Hop3(保费随年龄正常递增) -> Hop4(理赔历史不影响续保) -> Hop5(续保流程简单)",
+      "Evidence": [
+        {
+          "source_doc": "投保规则链接（点击可查看）",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_3",
+            "block_4"
+          ],
+          "KG_nodes": [
+            "Concept:首次投保年龄上限64周岁;续保至99周岁"
+          ]
+        },
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_5",
+          "block_ids": [
+            "block_10"
+          ],
+          "KG_nodes": [
+            "Concept:保费因年龄调整"
+          ]
+        },
+        {
+          "source_doc": "投保规则链接（点击可查看）",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_4"
+          ],
+          "KG_nodes": [
+            "Concept:理赔历史不影响续保资格"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_8",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:续保流程;到期前联系客服确认续保"
+          ]
+        }
+      ],
+      "难度": "困难",
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "我今年62岁了，还能买你们这个保险吗？如果能买的话，以后能一直续保到多少岁？过了65岁保费会不会涨得很厉害？如果我以后理赔过，会不会影响续保？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": [
+          "首次投保≤64岁",
+          "续保至99周岁"
+        ]
+      },
+      "user_profile": {
+        "age": 62
+      },
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "您今年62岁，仍在MSH精选个人全球医疗保险的首次投保年龄上限64周岁以内，可以正常购买。保单生效后可一直续保至99周岁——这是写入合同条款的保证，无需担心年老后保障中断。保费确实会随年龄增长而调整，但调整幅度是逐年平滑递增的，不会出现断崖式的暴涨。更重要的是，理赔历史不会影响您的续保资格——即使曾有大额理赔，保险公司也会按合同约定正常续保。建议趁还在64岁以内尽早投保，锁定终身的续保权益。续保手续也很简便——到期前联系客服即可办理，无需重新核保。 [page_1: block_3]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查投保规则→首次投保年龄上限64周岁，62岁仍在承保范围内",
+        "Hop2: 查投保规则→续保可至99周岁，写入合同条款",
+        "Hop3: 查计划书→保费随年龄正常精算递增，非断崖式暴涨",
+        "Hop4: 查投保规则→理赔历史不影响续保资格，即使大额理赔仍可正常续保",
+        "Hop5: 查服务手册→续保流程简便，到期前联系客服即可确认续保"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "建议尽早投保锁定续保资格"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(新生儿出生30天内可加保) -> Hop2(超时需重新核保+体检) -> Hop3(先天卵圆孔未闭适用先天性疾病60000限额) -> Hop4(超时重新投保可能被拒保)",
+      "Evidence": [
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_5",
+          "block_ids": [
+            "block_11"
+          ],
+          "KG_nodes": [
+            "Concept:新生儿出生30天内可申请加保"
+          ]
+        },
+        {
+          "source_doc": "客户告知书",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_2",
+            "block_3"
+          ],
+          "KG_nodes": [
+            "Concept:须如实告知健康状况;有既往病史需人工核保"
+          ]
+        },
+        {
+          "source_doc": "福利表",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:先天性疾病;最高限额60000元"
+          ]
+        }
+      ],
+      "难度": "困难",
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "宝宝出生一个月了，想把他加到我现有的保险里，现在办来得及吗？如果超过时间了怎么办？超过时间再申请的话要做什么？宝宝出生时医生说他心脏有个小洞（卵圆孔未闭），这种情况加保能通过吗？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": [
+          "新生儿30天内加保",
+          "先天性疾病最高60000元"
+        ]
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {
+        "has_existing_policy": true
+      }
+    },
+    "output": {
+      "advisor_response": "新生儿必须在出生后30天内申请加保，您宝宝刚满月已非常接近截止日期，请今天就去办理以免超时。如果超过30天未申请，则需按新被保险人的标准流程办理——填写投保单和健康告知书，保险公司会进行完整核保，可能要求提供体检报告。关于心脏卵圆孔未闭：在30天内加保的话，先天性疾病有最高60,000元的赔付限额，保障会覆盖但有限额；但一旦超时需要重新投保，保险公司会将其视为投保前的已知健康状况进行评估，可能拒保或附加条件承保。两者的待遇天差地别，请务必今天办理加保手续。 [page_5: block_11]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查计划书→新生儿须出生后30天内申请加保，超时失效",
+        "Hop2: 查客户告知书→超时需按新被保险人流程:填投保单+健康告知+可能体检",
+        "Hop3: 查福利表→先天性疾病最高限额60000元，卵圆孔未闭属此范畴",
+        "Hop4: 综合判断→30天内加保适用限额保障，超时重新投保可能被拒或附条件"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "紧急提醒立即在30天时限内办理加保"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(HPV疫苗属优享福利) -> Hop2(大中华和国际额度均为2000元) -> Hop3(全球保障额度3000元) -> Hop4(须提前预约不能直接报销)",
+      "Evidence": [
+        {
+          "source_doc": "门诊保障明细",
+          "page_id": "page_13",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:优享福利含体检/疫苗/牙科/眼科;大中华2000元;国际2000元;全球3000元"
+          ]
+        },
+        {
+          "source_doc": "福利表",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:大中华vs国际vs全球保障;优享福利额度对比"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_35",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:疫苗通过优享福利预约;不可直接去医院报销"
+          ]
+        }
+      ],
+      "难度": "困难",
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "tradeoff_planning",
+      "user_query": "我想打HPV九价疫苗，你们保险能报销吗？是在哪个保障项目下面的？我买的大中华增强保障和国际增强保障在这一项的额度一样吗？疫苗需要先去你们那边预约还是直接去医院打了拿发票回来报销？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": [
+          "优享福利含疫苗"
+        ]
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "HPV疫苗属于优享福利中的疫苗项目。大中华增强保障和国际增强保障的优享福利额度相同，均为每年最高2,000元；全球保障则为每年3,000元。需要特别注意一点：疫苗不能直接去医院打完拿发票回来报销——必须先通过MSH App或客服提前预约，由MSH安排合作机构接种。如果HPV疫苗费用超出优享额度，超出部分需自费。建议在预约时跟客服确认合作机构是否有九价HPV疫苗以及具体价格，以便提前规划额度的使用。 [page_13: block_0]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查门诊保障明细→HPV疫苗属于优享福利中的疫苗项目",
+        "Hop2: 查门诊保障明细→大中华和国际优享福利额度均为2000元，全球为3000元",
+        "Hop3: 查福利表→交叉确认三个保障计划的优享福利额度差异",
+        "Hop4: 查服务手册→疫苗须提前预约不可直接报销，超额度部分自费"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": true,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [
+        {
+          "sacrificed": "额度有限2000元",
+          "gained": "提前预约可合理规划使用"
+        }
+      ],
+      "next_action": "提醒提前预约并确认合作机构"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(东南亚出险可用国际紧急救援) -> Hop2(医疗转运+家属陪同费用由保险承担) -> Hop3(遗体遣返最高16万) -> Hop4(大中华地理范围外有100万紧急医疗限额)",
+      "Evidence": [
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_29",
+          "block_ids": [
+            "block_0",
+            "block_1",
+            "block_2"
+          ],
+          "KG_nodes": [
+            "Concept:国际紧急救援;24小时热线;医疗转运;含一名家属陪同"
+          ]
+        },
+        {
+          "source_doc": "住院保障明细",
+          "page_id": "page_22",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:遗体遣返;最高限额160000元"
+          ]
+        },
+        {
+          "source_doc": "福利表",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:常规地理范围外紧急医疗;大中华100万;国际100万;全球全额"
+          ]
+        }
+      ],
+      "难度": "困难",
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "我经常去东南亚出差，万一在当地出了严重车祸需要紧急转运回国治疗，你们能安排吗？费用是你们出还是我自己出？如果最坏的情况发生，遗体运回国能赔多少钱？我买的只是大中华增强保障，在东南亚出事能用吗？赔偿额度会不会不够？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": [
+          "紧急救援24小时热线",
+          "大中华增强含港澳台"
+        ]
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {
+        "target_product": "大中华增强保障"
+      },
+      "preferences": {},
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "MSH提供24小时国际紧急救援服务，在任何国家出险都可拨打全球热线启动救援。医疗转运费用由保险公司全额承担，转运过程中的医疗设备和随行医护人员费用也一并包含。一名家属陪同转运的交通费用同样在保障范围内。如果不幸发生最坏的情况，遗体遣返和就地安葬最高赔付160,000元。关于您最关心的保障范围问题——大中华增强保障虽然常规保障仅覆盖中国大陆及港澳台，但常规地理范围以外的紧急医疗有单独的1,000,000元额度，在东南亚遭遇事故完全在保障范围内，100万额度应对绝大多数紧急情况绰绰有余。建议立即将MSH 24小时全球救援热线存入手机通讯录。 [page_29: block_0]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查服务手册→MSH 24h全球紧急救援热线，任何国家均可启动",
+        "Hop2: 查服务手册→医疗转运费由保险公司全额承担，含设备+医护+1名家属陪同",
+        "Hop3: 查住院保障明细→遗体遣返最高赔付160000元",
+        "Hop4: 查福利表→大中华增强在地理范围外有100万紧急医疗限额，东南亚适用"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "提醒保存全球救援热线"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(10天仍在犹豫期内)→ Hop2(犹豫期内全额退保) -> Hop3(犹豫期后按短期费率扣除) -> Hop4(退保流程:联系客服→申请→退款) -> Hop5(替代方案:调整保障降保费)",
+      "Evidence": [
+        {
+          "source_doc": "投保规则链接（点击可查看）",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_1"
+          ],
+          "KG_nodes": [
+            "Concept:犹豫期内可全额退保"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_36",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:犹豫期后退保按短期费率扣除已过天数"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_4",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:退保流程;联系客服→填申请→审核→退款至原账户"
+          ]
+        },
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_2",
+          "block_ids": [
+            "block_4"
+          ],
+          "KG_nodes": [
+            "Concept:自付额折扣可降低保费;替代退保的调整方案"
+          ]
+        }
+      ],
+      "难度": "困难",
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "我上周刚买了这份保险，还没用过，家里人觉得太贵了想让我退掉。买了不到10天能退吗？能全退吗？如果我犹豫了没退，用了几个月以后再想退，还能退钱吗？退的话要走什么流程？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": [
+          "犹豫期内可全额退保"
+        ]
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {
+        "policy_active": true,
+        "days_since_purchase": 10
+      }
+    },
+    "output": {
+      "advisor_response": "您购买不到10天，仍在犹豫期内，可以申请全额退保，已缴纳的保费将全数无息退还。如果您现在犹豫没退，使用了几个月后再想退，则不再享受全额退款——保险公司会按短期费率表扣除已过天数的保费后，仅返还剩余部分，使用时间越长退还越少。退保流程为：联系MSH客服或通过App提交退保申请→填写退保申请书→保险公司审核→退款打回您原支付账户，一般7个工作日左右到账。如果只是觉得保费贵，建议先了解是否有调整方案（如选择自付额档位），不一定要退保——例如选择自付额档位可以大幅降低年保费，既保留了保障又不超预算。 [page_1: block_1]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查投保规则→犹豫期一般15天，购买10天在犹豫期内，可全额退保",
+        "Hop2: 查服务手册→犹豫期后退保按短期费率扣除，使用时间越长退得越少",
+        "Hop3: 查服务手册→退保流程:联系客服→填申请书→审核→7工作日退款到账",
+        "Hop5: 查计划书→可考虑选自付额档位降保费替代退保"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "建议先了解保费调整方案再决定是否退保"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(高血压=既往症→不涵盖) -> Hop2(投保须如实告知健康状况) -> Hop3(隐瞒不告知违反如实告知义务) -> Hop4(理赔审核可通过医保记录发现→拒赔+解约+不退保费)",
+      "Evidence": [
+        {
+          "source_doc": "福利表",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:既往症;不涵盖"
+          ]
+        },
+        {
+          "source_doc": "客户告知书",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_2"
+          ],
+          "KG_nodes": [
+            "Concept:须如实告知健康状况和既往病史"
+          ]
+        },
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_2",
+          "block_ids": [
+            "block_1"
+          ],
+          "KG_nodes": [
+            "Concept:如实告知义务;隐瞒可能影响理赔"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_26",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:理赔审核发现未告知既往症可拒赔"
+          ]
+        }
+      ],
+      "难度": "困难",
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "conflict_detection",
+      "user_query": "我有高血压一直在吃降压药控制，想买你们MSH的医疗险。我听人说以前有病的话保险公司不赔，是真的吗？那我投保的时候这个情况要不要告诉你们？如果我不说，以后因为高血压住院的话，保险公司会知道吗？知道了会有什么后果？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": [
+          "既往症不涵盖",
+          "须如实告知健康状况"
+        ]
+      },
+      "user_profile": {
+        "medical_history": "高血压"
+      },
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "您的高血压属于既往症——即在投保前已经存在的疾病或症状。MSH精选个人全球医疗保险对既往症不予承保，因此高血压相关的住院和治疗费用不在保障范围内。但这不等于您不能买保险，保险对其他疾病仍然有效。投保时您务必在健康告知书中如实申报高血压的情况，这是法定的如实告知义务。如果您选择隐瞒不报，将来因高血压住院申请理赔时，保险公司在审核过程中可以通过医保就诊记录、医院病历等渠道核查出您的既往病史。一旦查实投保时未如实告知，保险公司有权：一、拒绝本次理赔；二、单方面解除保险合同；三、已缴纳的保费不予退还。届时不仅保障没了，保费也白交了。如实告知后由保险公司进行核保评估，您还能获得一个确定的承保结论。 [page_2: block_1]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查福利表→既往症不涵盖，高血压属既往症，相关费用不在保障范围",
+        "Hop2: 查客户告知书→投保时有法定如实告知义务，须填报高血压病史",
+        "Hop3: 查计划书→隐瞒不告知违反了如实告知义务条款",
+        "Hop4: 查服务手册→理赔审核可核查医保/病历记录发现既往病史→拒赔+解约+不退保费"
+      ],
+      "evaluation": {
+        "coverage_complete": false,
+        "budget_ok": null,
+        "conflict_detected": true,
+        "feasible": false
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "强烈建议如实告知后由保险公司核保评估"
+    }
+  }
+]

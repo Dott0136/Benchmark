@@ -1,0 +1,6 @@
+{
+  "Standardized_Topic": "除外责任及既往症确认",
+  "Core_Entities": ["除外责任", "既往症", "自付额"],
+  "Comparison_Dimensions": ["未支付费用处理", "合同终止条件"],
+  "Exclusion_Tags": ["非保险责任范围", "不含牙科"]
+}

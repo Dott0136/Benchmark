@@ -1,0 +1,6 @@
+{
+  "Standardized_Topic": "全球医疗保险",
+  "Core_Entities": ["全球医疗保障", "投保单", "个人保险"],
+  "Comparison_Dimensions": ["覆盖范围", "保险有效期"],
+  "Exclusion_Tags": ["不含特定地区限制", "非团体保险"]
+}

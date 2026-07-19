@@ -1,0 +1,54 @@
+{
+  "total": 200,
+  "hops": {
+    "2": {
+      "count": 80,
+      "pct": 40.0
+    },
+    "3": {
+      "count": 60,
+      "pct": 30.0
+    },
+    "4": {
+      "count": 60,
+      "pct": 30.0
+    }
+  },
+  "difficulty": {
+    "medium": {
+      "count": 145,
+      "pct": 72.5
+    },
+    "hard": {
+      "count": 55,
+      "pct": 27.5
+    }
+  },
+  "category": {
+    "保费查询": {
+      "count": 122,
+      "pct": 61.0
+    },
+    "规则推理": {
+      "count": 38,
+      "pct": 19.0
+    },
+    "服务流程": {
+      "count": 10,
+      "pct": 5.0
+    },
+    "方案规划": {
+      "count": 16,
+      "pct": 8.0
+    },
+    "image": {
+      "count": 9,
+      "pct": 4.5
+    },
+    "信息澄清": {
+      "count": 5,
+      "pct": 2.5
+    }
+  },
+  "image_count": 9
+}

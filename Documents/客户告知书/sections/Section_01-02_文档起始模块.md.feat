@@ -1,0 +1,6 @@
+{
+  "Standardized_Topic": "保险经纪服务说明",
+  "Core_Entities": ["投保方案拟定", "索赔协助", "保险责任", "责任免除", "犹豫期"],
+  "Comparison_Dimensions": ["业务范围", "经营区域", "客户告知事项"],
+  "Exclusion_Tags": ["不含港、澳、台地区", "宣传资料非合同"]
+}

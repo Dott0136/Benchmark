@@ -1,0 +1,577 @@
+{
+  "metadata": {
+    "source": "2024MSH精选个人全球医疗保险计划书",
+    "sections_analyzed": 10,
+    "extraction_date": "2026-05-19",
+    "entity_count": 68
+  },
+  "entities": [
+    {
+      "id": "E001",
+      "name": "2024 MSH精选个人全球医疗保险",
+      "name_en": "Advanced Individual Health Plan",
+      "category": "机构与组织",
+      "subcategory": "保险产品",
+      "description": "MSH推出的个人全球医疗保险计划，提供全球范围内的医疗保障",
+      "source_section": "Section_01"
+    },
+    {
+      "id": "E002",
+      "name": "MSH INTERNATIONAL",
+      "category": "机构与组织",
+      "subcategory": "保险公司",
+      "description": "国际健康险设计和管理的全球领军者，成立于1974年，总部位于法国巴黎、加拿大多伦多、中东迪拜和中国上海，服务覆盖全球200个国家",
+      "source_section": "Section_10"
+    },
+    {
+      "id": "E003",
+      "name": "MSH CHINA",
+      "category": "机构与组织",
+      "subcategory": "保险公司",
+      "description": "成立于2001年，总部位于上海，在北京、广州、深圳、成都、香港、新加坡设有办公室，在苏州、武汉、大连、合肥、哈尔滨、温州设有服务代表处",
+      "source_section": "Section_10"
+    },
+    {
+      "id": "E004",
+      "name": "大中华增强保障",
+      "category": "业务资产与凭证",
+      "subcategory": "计划类型",
+      "description": "地理涵盖范围为中国大陆及港澳台的保险计划类型",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E005",
+      "name": "国际增强保障",
+      "category": "业务资产与凭证",
+      "subcategory": "计划类型",
+      "description": "地理涵盖范围为全球除美国和加拿大的保险计划类型",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E006",
+      "name": "全球保障",
+      "category": "业务资产与凭证",
+      "subcategory": "计划类型",
+      "description": "地理涵盖范围为全球任何国家和地区的保险计划类型",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E007",
+      "name": "被保险人",
+      "category": "人物与角色",
+      "subcategory": "保险角色",
+      "description": "受保险合同保障的人，包括主被保险人和附属被保险人",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E008",
+      "name": "主被保险人",
+      "category": "人物与角色",
+      "subcategory": "保险角色",
+      "description": "保险合同的主要被保障人，配偶或子女可作为附属被保险人",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E009",
+      "name": "附属被保险人",
+      "category": "人物与角色",
+      "subcategory": "保险角色",
+      "description": "主被保险人的配偶或子女，投保时子女应未满21周岁，全日制在校学生未超过26周岁",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E010",
+      "name": "投保人",
+      "category": "人物与角色",
+      "subcategory": "保险角色",
+      "description": "购买保险并订立合同的一方，可以书面形式通知保险人解除合同",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E011",
+      "name": "保险人",
+      "category": "人物与角色",
+      "subcategory": "保险角色",
+      "description": "承保方，即保险公司，负责理赔和保险责任",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E012",
+      "name": "免赔额",
+      "category": "业务资产与凭证",
+      "subcategory": "保险条款",
+      "description": "在保险赔付之前，被保险人需要自己承担的一部分费用，可选0/12,000/30,000/50,000元",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E013",
+      "name": "年免赔额折扣",
+      "category": "业务资产与凭证",
+      "subcategory": "保险条款",
+      "description": "仅适用于单独住院计划，¥12,000免赔额折扣25%，¥30,000折扣45%，¥50,000折扣60%",
+      "source_section": "Section_05"
+    },
+    {
+      "id": "E014",
+      "name": "事先授权",
+      "category": "业务资产与凭证",
+      "subcategory": "保险条款",
+      "description": "某些特定治疗前需向保险公司申请并获得书面许可，否则保险人有权不承担保险责任",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E015",
+      "name": "既往症",
+      "category": "业务资产与凭证",
+      "subcategory": "保险条款",
+      "description": "在保险人对其保险责任生效前被保险人已就此接受诊断、医学咨询或治疗或服用药物、显现症状的疾病或损伤，不涵盖",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E016",
+      "name": "等待期",
+      "category": "业务资产与凭证",
+      "subcategory": "保险条款",
+      "description": "新保住院和门诊有30天等待期（意外伤害除外），续保无等待期",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E017",
+      "name": "昂贵医院",
+      "category": "机构与组织",
+      "subcategory": "医院类型",
+      "description": "医疗服务费用较高的医院，被保险人在这些医院接受治疗时可能需要支付更高费用或遵循更严格的理赔规定",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E018",
+      "name": "直付医院",
+      "category": "机构与组织",
+      "subcategory": "医院类型",
+      "description": "保险公司直接与医院结算费用，客户无需先行垫付医疗费用",
+      "source_section": "Section_07"
+    },
+    {
+      "id": "E019",
+      "name": "公立医院",
+      "category": "机构与组织",
+      "subcategory": "医院类型",
+      "description": "政府举办的医院，属于医院涵盖范围的选项之一",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E020",
+      "name": "私立医院",
+      "category": "机构与组织",
+      "subcategory": "医院类型",
+      "description": "非政府举办的医院，属于医院涵盖范围的选项之一",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E021",
+      "name": "全国新世纪集团旗下医疗机构",
+      "category": "机构与组织",
+      "subcategory": "昂贵医院",
+      "description": "昂贵医院，除天津和平新世纪妇儿医院、北京怡德医院、青岛新世纪妇儿医院、成都新世纪妇女儿童医院外",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E022",
+      "name": "百汇医疗集团",
+      "category": "机构与组织",
+      "subcategory": "昂贵医院",
+      "description": "昂贵医院，除香港的百汇医疗机构、百汇馨康品牌旗下的医疗机构、上海百汇医院外",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E023",
+      "name": "北京和睦家医院",
+      "category": "机构与组织",
+      "subcategory": "昂贵医院",
+      "description": "昂贵医院，包括将台路院区、北京和睦家启望诊所、北京和睦家康复医院",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E024",
+      "name": "天津和睦家医院",
+      "category": "机构与组织",
+      "subcategory": "昂贵医院",
+      "description": "昂贵医院",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E025",
+      "name": "海南博鳌和睦家医疗中心",
+      "category": "机构与组织",
+      "subcategory": "昂贵医院",
+      "description": "昂贵医院",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E026",
+      "name": "青岛和睦家医院",
+      "category": "机构与组织",
+      "subcategory": "昂贵医院",
+      "description": "昂贵医院",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E027",
+      "name": "上海东方国际医疗中心",
+      "category": "机构与组织",
+      "subcategory": "昂贵医院",
+      "description": "昂贵医院",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E028",
+      "name": "莱佛士医疗",
+      "category": "机构与组织",
+      "subcategory": "昂贵医院",
+      "description": "昂贵医院，包括北京/深圳/天津/天津泰达/南京/大连诊所及国际(SOS)救援中心",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E029",
+      "name": "港安医院",
+      "category": "机构与组织",
+      "subcategory": "昂贵医院",
+      "description": "昂贵医院，位于香港",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E030",
+      "name": "养和医院",
+      "category": "机构与组织",
+      "subcategory": "昂贵医院",
+      "description": "昂贵医院，位于香港",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E031",
+      "name": "明德医院",
+      "category": "机构与组织",
+      "subcategory": "昂贵医院",
+      "description": "昂贵医院，位于香港",
+      "source_section": "Section_04"
+    },
+    {
+      "id": "E032",
+      "name": "住院治疗",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "需事先授权，包含住院食宿费、手术室费、重症监护病房费、医师诊疗费等",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E033",
+      "name": "门诊治疗",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "可选门诊保障，包含医师诊疗费、处方药费、化验费、理疗费、中医治疗等",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E034",
+      "name": "特殊门诊治疗",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "包含骨盆造瘘治疗、器官移植抗排异药物、恶性肿瘤电疗、化学疗法、放射治疗、肿瘤靶向疗法、肿瘤免疫疗法、肿瘤内分泌疗法及质子重离子疗法",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E035",
+      "name": "紧急医疗转运",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "需事先授权，包含一位陪同人员陪同医疗转运的公共交通工具费和住宿费",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E036",
+      "name": "紧急牙科治疗",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "因遭受意外伤害而受损的、原未经过任何治疗的、完整无损的自身牙齿的紧急治疗和修复，首次治疗须在意外发生起30日之内",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E037",
+      "name": "遗体遣返和就地安葬",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "紧急医疗运送保障的一部分",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E038",
+      "name": "异地就医交通费补贴",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "含飞机、火车、汽车和轮船，不限舱位，限住院治疗前后14天内，含一名陪同人员",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E039",
+      "name": "住院现金津贴",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "每次住院治疗第6天起，600元/天，累计以30天为上限",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E040",
+      "name": "中国大陆公立医院护工津贴",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "300元/天，累计以15天为上限",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E041",
+      "name": "先天性疾病",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "最高限额60,000元",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E042",
+      "name": "重大疾病",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "包含癌症（恶性肿瘤、良性脑肿瘤、良性脊髓肿瘤）、脑中风、心脏病、艾滋病、器官衰竭或移植及其并发症等，若非既往症则全额理赔",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E043",
+      "name": "慢性病",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "福利表中列出的保障项目之一",
+      "source_section": "Section_02"
+    },
+    {
+      "id": "E044",
+      "name": "可选门诊保障",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "可选附加的门诊保障，大中华增强保障年度最高理赔限额40,000元，国际增强保障和全球保障80,000元",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E045",
+      "name": "可选补充健享包",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "仅适用于门诊+住院计划，可选2,000元或5,000元额度，含体检、疫苗、牙科、眼科",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E046",
+      "name": "优享福利",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "允许客户自由选择福利赔付，含体检、疫苗、牙科、眼科，大中华/国际增强保障最高限额2,000元，全球保障最高限额3,000元",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E047",
+      "name": "筛查福利",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "肠道早期病变无创筛查（常卫清）、幽门螺旋杆菌筛查（幽幽管）、HPV人乳头瘤病毒检测筛查三选一，一年一次，全额理赔",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E048",
+      "name": "非处方药费",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "允许被保险人自行通过线上或线下药店购买非处方药、设备、耗材，大中华增强保障最高限额200元，国际增强保障300元，全球保障500元",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E049",
+      "name": "家庭折扣",
+      "category": "业务资产与凭证",
+      "subcategory": "保险条款",
+      "description": "二人及以上家庭成员一起投保可享受-5%保费折扣",
+      "source_section": "Section_05"
+    },
+    {
+      "id": "E050",
+      "name": "优客计划",
+      "category": "业务资产与凭证",
+      "subcategory": "保险条款",
+      "description": "续保费率规则：每年赔付0-3次0%涨幅，4-10次标准涨幅，10次以上标准涨幅+12%",
+      "source_section": "Section_06"
+    },
+    {
+      "id": "E051",
+      "name": "7*24小时呼叫中心",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "365天24小时全天候服务，支持中英双语，协助处理福利、流程、医院推荐及分诊预约",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E052",
+      "name": "专属客服",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "帮助客户更顺畅地使用福利计划，为复杂案件（理赔申诉、预授权协助、第二诊疗意见等）提供协助",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E053",
+      "name": "药房直付服务",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "帮助客户省时省力，享受快递送药上门，MSH依据保险福利涵盖药品费用",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E054",
+      "name": "医疗网络外的垫付服务",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "在非MSH直付签约网络发生住院时，联系MSH进行预授权，审核通过后由MSH指定服务人员前往医院支付医疗费用",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E055",
+      "name": "第二诊疗意见",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "在获得第一医疗意见的基础上，咨询第三方医疗机构或专业医生的意见，获得关于病情诊断或治疗的第二次专业建议",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E056",
+      "name": "MSH CHINA驻院代表",
+      "category": "人物与角色",
+      "subcategory": "服务角色",
+      "description": "在可提供直付服务的知名公立医院国际部或普通部提供驻院代表服务，如华山医院国际医疗中心、瑞金医院特需医疗保健中心、北京协和医院国际医疗部等",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E057",
+      "name": "好\"欣\"情-心理援助服务",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "提供系统的心理援助安排服务，涵盖情绪困扰、工作压力、人际关系等问题，全年次数不限",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E058",
+      "name": "24H线上健康咨询服务",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "7*24小时全年不间断在线健康咨询服务，仅住院方案5次/年，门诊+住院方案10次/年",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E059",
+      "name": "就医陪同服务",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "由专业陪诊服务人员陪同前往医院就诊，协助完成就诊登记、缴费、检查、取药等流程，每个保险年度限1次/人",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E060",
+      "name": "院后居家远程康复指导",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "由专业服务团队进行综合评估、出具康护指导书，并通过电话进行一对一讲解和远程咨询，每个保险年度限1次/人",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E061",
+      "name": "出院护送服务",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "专人协助办理出院手续，专业服务人员全程陪伴、照护，含车辆接送，每个保险年度限1次/人",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E062",
+      "name": "上门护理服务",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "为身体状况不佳、难以前往医疗机构的客户提供上门护理服务，5次/年",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E063",
+      "name": "重疾与复杂病情案件管理",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "专业医疗服务团队与系统化持续跟进，提供全过程、全方位的健康管理服务",
+      "source_section": "Section_08"
+    },
+    {
+      "id": "E064",
+      "name": "全球个人查询系统",
+      "category": "业务资产与凭证",
+      "subcategory": "服务项目",
+      "description": "客户可在服务平台上查询理赔进度、福利、直付医疗网络，并下载附有个人信息的理赔申请表",
+      "source_section": "Section_09"
+    },
+    {
+      "id": "E065",
+      "name": "ISO9001质量管理体系认证",
+      "category": "法律法规与资质",
+      "subcategory": "资质认证",
+      "description": "MSH INTERNATIONAL是国内首个通过该认证的国际健康险服务提供商",
+      "source_section": "Section_09"
+    },
+    {
+      "id": "E066",
+      "name": "ISO27001信息安全管理体系认证",
+      "category": "法律法规与资质",
+      "subcategory": "资质认证",
+      "description": "MSH INTERNATIONAL是国内首个通过该认证的国际健康险服务提供商",
+      "source_section": "Section_09"
+    },
+    {
+      "id": "E067",
+      "name": "理疗费",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "包括物理治疗、脊柱指压治疗、职业病恢复指导、功能训练、手法治疗和语言障碍治疗等，大中华增强保障1,000元/次累计12次，国际增强保障1,000元/次累计20次，全球保障1,500元/次累计20次",
+      "source_section": "Section_03"
+    },
+    {
+      "id": "E068",
+      "name": "临终关怀",
+      "category": "业务资产与凭证",
+      "subcategory": "保障项目",
+      "description": "住院保障中最高45天/年，门诊保障中也有涵盖",
+      "source_section": "Section_02"
+    }
+  ],
+  "summary": {
+    "total_entities": 68,
+    "by_category": {
+      "机构与组织": 17,
+      "人物与角色": 6,
+      "业务资产与凭证": 40,
+      "法律法规与资质": 2
+    },
+    "by_subcategory": {
+      "保险产品": 1,
+      "保险公司": 2,
+      "医院类型": 3,
+      "昂贵医院": 11,
+      "保险角色": 5,
+      "服务角色": 1,
+      "计划类型": 3,
+      "保险条款": 5,
+      "保障项目": 18,
+      "服务项目": 14,
+      "资质认证": 2
+    }
+  }
+}

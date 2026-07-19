@@ -1,0 +1,6 @@
+{
+  "Standardized_Topic": "投保前注意事项",
+  "Core_Entities": ["保险条款", "如实告知", "亲笔签名", "居住要求", "健康调查问卷"],
+  "Comparison_Dimensions": ["信息真实性", "居住时间要求", "既往症处理"],
+  "Exclusion_Tags": ["非理赔流程", "不含续保"]
+}

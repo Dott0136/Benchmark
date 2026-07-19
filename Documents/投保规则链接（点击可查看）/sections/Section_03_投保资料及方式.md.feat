@@ -1,0 +1,6 @@
+{
+  "Standardized_Topic": "家庭折扣与投保规则",
+  "Core_Entities": ["家庭折扣", "门诊责任", "住院免赔额", "投保方式", "投保资料"],
+  "Comparison_Dimensions": ["折扣比例", "保险责任选择", "投保渠道"],
+  "Exclusion_Tags": ["不含单人投保", "非续保"]
+}

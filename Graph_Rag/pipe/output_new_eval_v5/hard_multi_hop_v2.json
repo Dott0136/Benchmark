@@ -1,0 +1,852 @@
+[
+  {
+    "metadata": {
+      "题型分类": "隐式链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(识别产品→MSH精选个人全球医疗保险) -> Hop2(查KG→发行机构为MSH CHINA) -> Hop3(查MSH CHINA关联→驻院代表服务) -> Hop4(查服务手册→驻院代表理赔材料+时效)",
+      "难度": "困难",
+      "Evidence": [
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Entity:2024MSH精选个人全球医疗保险",
+            "Entity:MSH CHINA"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_28",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:驻院代表服务"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_25",
+          "block_ids": [
+            "block_1",
+            "block_4"
+          ],
+          "KG_nodes": [
+            "Concept:理赔材料清单",
+            "Concept:理赔时效7-15工作日"
+          ]
+        }
+      ],
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "MSH精选个人全球医疗保险这款产品是哪家公司发行的？这家公司在国内医院有没有驻院代表服务？如果有的话，通过驻院代表办理的理赔，需要准备哪些材料？理赔款多久能到账？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": []
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "MSH精选个人全球医疗保险由MSH CHINA（万欣和保险服务）发行。MSH在国内主要合作医院设有驻院代表，可协助办理理赔手续。通过驻院代表办理理赔一般需要准备：身份证、保险卡、住院发票原件、费用明细清单、出院小结或病历。驻院代表可现场指导填写理赔申请表，审核通过后赔款一般在7-15个工作日内到账。 [page_28: block_0]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查KG识别产品→MSH精选个人全球医疗保险(Entity:产品)",
+        "Hop2: 查KG关系→该产品由MSH CHINA发行(Entity:机构;Relation:issues_product)",
+        "Hop3: 查MSH CHINA关联→服务手册中包含驻院代表服务章节",
+        "Hop4: 查驻院代表服务→需准备身份证/保险卡/发票/明细/病历,审核7-15工作日到账"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "等待用户确认"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "隐式链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(识别产品→国际增强保障) -> Hop2(查KG地理范围→全球除美国和加拿大) -> Hop3(判断目的地→多伦多为加拿大,纽约/芝加哥为美国) -> Hop4(结论→全部在排除范围,无法理赔)",
+      "难度": "困难",
+      "Evidence": [
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Entity:MSH精选_国际增强保障"
+          ]
+        },
+        {
+          "source_doc": "福利表",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:地理涵盖范围;国际增强保障=全球除美国和加拿大"
+          ]
+        },
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_3",
+          "block_ids": [
+            "block_5"
+          ],
+          "KG_nodes": [
+            "Concept:国际增强保障不覆盖美国和加拿大"
+          ]
+        }
+      ],
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "conflict_detection",
+      "user_query": "我买的是你们那个出国也能用的医疗险。下个月公司要派我去北美总部出差培训，第一站先飞多伦多待两周，然后去纽约一周，最后到芝加哥一周。我以前最多就去过香港和东南亚，第一次去那么远，有点紧张。想问一下万一到了那边因为水土不服或者时差原因突然生病了，我就近找个walk-in诊所或者医院急诊就行吧？以前去香港的时候直接去医院刷卡就行，北美那边也是直接去医院就能用吧？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": []
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {
+        "location": "计划去北美",
+        "destinations": [
+          "多伦多",
+          "纽约",
+          "芝加哥"
+        ]
+      }
+    },
+    "output": {
+      "advisor_response": "非常抱歉，这里有一个重要问题需要提醒您。您购买的是国际增强保障，其地理覆盖范围为全球除美国和加拿大。您提到的多伦多（加拿大）、纽约和芝加哥（美国）恰好都在保障范围之外，在这些城市产生的医疗费用将无法获得理赔。如果您的行程中包含这些北美城市，建议考虑升级为全球保障——全球保障覆盖全球任何国家和地区，含美国和加拿大。 [page_1: block_0]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 用户说「出国也能用的」→对应KG中的国际增强保障(MSH精选_国际增强保障)",
+        "Hop2: 查国际增强保障地理范围→福利表显示「全球除美国和加拿大」",
+        "Hop3: 用户目的地多伦多(加拿大)+纽约/芝加哥(美国)→全部在排除范围内",
+        "Hop4: 结论→该计划不覆盖北美行程,需升级为全球保障"
+      ],
+      "evaluation": {
+        "coverage_complete": false,
+        "budget_ok": null,
+        "conflict_detected": true,
+        "feasible": false
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "等待用户确认"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "隐式链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(识别医院→和睦家是昂贵医院) -> Hop2(查KG→昂贵医院列表含和睦家) -> Hop3(查计划书→住院/日间手术需事先授权) -> Hop4(结论→必须先授权,否则可能拒赔)",
+      "难度": "困难",
+      "Evidence": [
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_4",
+          "block_ids": [
+            "block_12"
+          ],
+          "KG_nodes": [
+            "Entity:昂贵医院列表;和睦家在列"
+          ]
+        },
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_4",
+          "block_ids": [
+            "block_13"
+          ],
+          "KG_nodes": [
+            "Concept:事先授权;住院治疗需事先授权"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_24",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:事先授权可通过App或客服办理"
+          ]
+        }
+      ],
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "我一直想去和睦家做一个拖了很久的膝关节镜手术，趁最近不忙约了下周三。我买的保险是可以去和睦家的那种。我就直接按时去手术就行了吧？完事之后把发票拍照在你们App上传就能报销了吧？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": []
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "提醒您注意：虽然您的保险可以覆盖和睦家医院，但是膝关节镜手术属于日间手术或住院治疗，需要事先获得保险公司的授权。您不能直接去手术再回来报销——如果未获得事先授权，可能影响理赔甚至导致拒赔。请您立即通过MSH App或拨打客服电话申请事先授权，授权通过后再进行手术。 [page_4: block_13]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 用户说「可以去和睦家」→大中华增强保障选项二(含昂贵医院),和睦家在昂贵医院列表内",
+        "Hop2: 膝关节镜是日间手术→查计划书发现住院和日间手术都需事先授权",
+        "Hop3: 用户打算直接去手术不事先报备→触发事先授权规则→可能拒赔",
+        "Hop4: 结论→必须先在App/客服申请授权,通过后才能手术"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": true,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "等待用户确认"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "隐式链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(识别概念→免赔额折扣降低保费) -> Hop2(查KG→免赔额仅适用于单独住院计划) -> Hop3(用户买了门诊&住院→门诊部分不享受自付额折扣) -> Hop4(结论→要折扣须改为仅住院方案,放弃门诊)",
+      "难度": "困难",
+      "Evidence": [
+        {
+          "source_doc": "住院保障明细",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:免赔额;仅适用于单独住院计划"
+          ]
+        },
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_2",
+          "block_ids": [
+            "block_4"
+          ],
+          "KG_nodes": [
+            "Concept:免赔额折扣;仅适用于仅住院方案"
+          ]
+        },
+        {
+          "source_doc": "保障计划利益表链接（点击可查看）",
+          "page_id": "page_2",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:自付额三档;仅适用于住院"
+          ]
+        }
+      ],
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "conflict_detection",
+      "user_query": "我买的是你们国内港澳台那个医疗险，带门诊的。我一个同事也买的你们家，但他跟我说他选了个自己先掏一万二的档位，一年的保费比我便宜好多。我想问我能现在也选这个档吗？是不是选了以后每次看门诊也能省不少？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": []
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "这里需要纠正一个常见的误区。您同事享受的保费折扣来自于选择了自付额档位，但自付额折扣仅适用于单独住院计划——也就是只买住院保障、不买门诊保障的方案。您买的是门诊&住院方案，门诊部分的保费不受自付额折扣影响。如果您想享受折扣，需要改为仅住院方案，但这意味着门诊保障会取消。两者各有利弊，主要看您的门诊需求频率再做决定。 [page_2: block_4]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 用户同事「先掏一万二」→对应免赔额12000元档位→享受保费折扣",
+        "Hop2: 查KG→免赔额概念→defines→需事先授权,限于住院年免赔额→说明仅适用于住院",
+        "Hop3: 用户买的是门诊&住院方案→自付额折扣不适用于门诊部分",
+        "Hop4: 结论→如果要折扣须改为仅住院方案,但会失去门诊保障"
+      ],
+      "evaluation": {
+        "coverage_complete": false,
+        "budget_ok": null,
+        "conflict_detected": true,
+        "feasible": false
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "等待用户确认"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "隐式链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(查计划书→新生儿30天内可加保) -> Hop2(查福利表→先天性疾病≠既往症,有60000限额) -> Hop3(查客户告知书→须如实健康告知) -> Hop4(结论→30天内办理,如实告知,核保评估)",
+      "难度": "困难",
+      "Evidence": [
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_5",
+          "block_ids": [
+            "block_11"
+          ],
+          "KG_nodes": [
+            "Concept:新生儿加保;出生后30天内"
+          ]
+        },
+        {
+          "source_doc": "福利表",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:先天性疾病;最高限额60000元",
+            "Concept:既往症;不涵盖"
+          ]
+        },
+        {
+          "source_doc": "客户告知书",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_2"
+          ],
+          "KG_nodes": [
+            "Concept:健康告知;须如实告知;隐瞒影响理赔"
+          ]
+        }
+      ],
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "conflict_detection",
+      "user_query": "我宝宝刚出生两周，想加到我的MSH保险里。但是宝宝出生的时候儿科医生查房说心脏听诊有杂音，做了彩超发现是卵圆孔未闭，医生说很多新生儿都有，大半岁以内能自己长好。我想问这种情况能现在加上吗？还是等长好了再加？医生的意思是这不是什么大病，我需要跟保险公司提这件事吗？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": []
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {
+        "has_baby": true,
+        "baby_age_days": 14,
+        "baby_condition": "卵圆孔未闭"
+      }
+    },
+    "output": {
+      "advisor_response": "宝宝现在两周大，还在出生后30天的加保时限内，请尽快办理。关于心脏卵圆孔未闭的问题：第一，这属于先天性疾病，在MSH保险中有最高60,000元的赔付限额。这里需要特别说明：先天性疾病与既往症是不同的概念——既往症不涵盖，但先天性疾病在保障范围内；第二，投保时必须如实填写健康告知书说明这一情况，不能隐瞒。如果不说而被保险公司后来发现，可能影响理赔甚至解除合同。保险公司会根据情况核保，通常不会直接拒保但可能附加条件。建议在30天内尽快提交，不要等到长好了再加——超时后手续会更复杂。 [page_5: block_11]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查计划书→新生儿出生后30天内可申请加保,超时将按新投保处理",
+        "Hop2: 查福利表→卵圆孔未闭是先天性疾病≠既往症→先天性疾病有60000元限额",
+        "Hop3: 查客户告知书→必须如实填写健康告知,隐瞒会影响理赔",
+        "Hop4: 结论→30天内办理,如实告知,保险公司核保评估后决定承保条件"
+      ],
+      "evaluation": {
+        "coverage_complete": false,
+        "budget_ok": null,
+        "conflict_detected": true,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "等待用户确认"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "隐式链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(查住院保障明细→住院现金津贴600元/天,第6天起) -> Hop2(住院15天→津贴天数=15-5=10天) -> Hop3(查住院保障明细→护工津贴300元/天,15天上限) -> Hop4(合计=600×10+300×15=10500元)",
+      "难度": "困难",
+      "Evidence": [
+        {
+          "source_doc": "住院保障明细",
+          "page_id": "page_14",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:住院现金津贴;600元/天第6天起累计30天上限"
+          ]
+        },
+        {
+          "source_doc": "住院保障明细",
+          "page_id": "page_15",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:护工津贴;300元/天累计15天上限"
+          ]
+        },
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_2",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:住院保障责任涵盖住院津贴和护工津贴"
+          ]
+        }
+      ],
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "我妈上个月因为急性胰腺炎住院了，一共住了15天才出院。我记得买保险的时候业务员说过住院每天有几百块的补贴，具体多少我忘了，还说什么要满几天才开始给。另外住院期间我请了个护工照顾我妈，护工费一天300块，这个保险能报吗？我妈这次住院大概能拿回多少钱？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": []
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "MSH的住院现金津贴标准为每天600元，但从住院第6天起才开始计算。您妈妈住院15天，津贴计算天数为第6天到第15天共10天，小计6,000元。护工津贴（中国大陆公立医院）每天300元，累计以15天为上限，您妈妈住院15天正好在限额内，可报销4,500元。两项合计，您妈妈这次住院一共可拿回10,500元。记得保留住院发票和护工费用收据用于理赔。 [page_14: block_0]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查住院保障明细→住院现金津贴=600元/天,从第6天起算,累计30天上限",
+        "Hop2: 住院15天→津贴天数=15-5=10天→600×10=6000元",
+        "Hop3: 查住院保障明细→护工津贴=300元/天,累计15天上限",
+        "Hop4: 护工15天→300×15=4500元(未超上限)→合计=6000+4500=10500元"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "等待用户确认"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "隐式链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(查服务手册→24h紧急救援热线) -> Hop2(查服务手册→含医疗转运+遗体遣返) -> Hop3(查住院保障明细→遗体遣返最高160000元) -> Hop4(查福利表→全球保障地理范围外全额理赔)",
+      "难度": "困难",
+      "Evidence": [
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_29",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:国际紧急救援;24小时热线"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_29",
+          "block_ids": [
+            "block_2",
+            "block_3"
+          ],
+          "KG_nodes": [
+            "Concept:医疗转运;遗体遣返"
+          ]
+        },
+        {
+          "source_doc": "住院保障明细",
+          "page_id": "page_22",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:遗体遣返和就地安葬;最高160000元"
+          ]
+        },
+        {
+          "source_doc": "福利表",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:全球保障;常规地理范围外紧急医疗全额理赔"
+          ]
+        }
+      ],
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "我买的是你们全球保障。我老公是登山爱好者，下个月跟队去尼泊尔爬喜马拉雅山。虽然他说路线很成熟安全，但我还是忍不住担心。万一，我是说万一，在那边出了严重的事故，你们有没有什么救援服务能把人从山上运下来送回国内治疗？如果最坏的情况发生了，遗体能运回国吗？这些费用是我们自己出还是保险公司cover的？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": []
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {}
+    },
+    "output": {
+      "advisor_response": "全球保障包含24小时国际紧急救援服务。遇到紧急情况请立即拨打MSH全球紧急救援热线（保单上有号码），救援团队会协调安排医疗转运，将伤者送往最近或最适合的医疗机构，必要时可转运回国内治疗，费用由保险公司承担。如果不幸身故，遗体遣返和就地安葬费用最高赔付160,000元。不过需要提醒您，登山属于高风险运动，某些超出常规旅游范围的极限登山活动可能需要额外确认保障条款。建议出行前联系客服确认。 [page_29: block_0]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查服务手册→全球保障包含24小时国际紧急救援,拨打热线",
+        "Hop2: 查服务手册→救援涵盖医疗转运(含直升机)和遗体遣返",
+        "Hop3: 查住院保障明细→遗体遣返及就地安葬最高限额160000元",
+        "Hop4: 查福利表→全球保障常规地理范围外紧急医疗全额理赔,尼泊尔在范围内"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "等待用户确认"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "隐式链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(查投保规则→首次投保上限64岁) -> Hop2(查投保规则→续保至99岁需连续续保) -> Hop3(判断→断保后重新投保适用首次投保规则) -> Hop4(结论→67岁>64岁,无法重新投保)",
+      "难度": "困难",
+      "Evidence": [
+        {
+          "source_doc": "投保规则链接（点击可查看）",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_3"
+          ],
+          "KG_nodes": [
+            "Concept:首次投保年龄上限64周岁"
+          ]
+        },
+        {
+          "source_doc": "投保规则链接（点击可查看）",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_4"
+          ],
+          "KG_nodes": [
+            "Concept:续保至99周岁"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_8",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:团险终止30天内可转个人;断保需重新核保"
+          ]
+        }
+      ],
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "conflict_detection",
+      "user_query": "我爸爸今年67了，他62岁的时候买过你们MSH的医疗险，交了三年，后来65岁那年因为觉得身体还行就停了一年多没续费。最近他身体不太好，想重新把保险续上。还能续吗？是不是直接去App上点续费就行了？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": []
+      },
+      "user_profile": {
+        "age": 67
+      },
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {
+        "previous_insurance": true,
+        "lapsed": true
+      }
+    },
+    "output": {
+      "advisor_response": "非常遗憾，您父亲的情况有一个关键障碍。MSH精选个人全球医疗保险的首次投保年龄上限为64周岁，续保可至99周岁——但前提是连续续保没有中断。您父亲65岁起已经断保超过一年，现在67岁想恢复保障将适用首次投保规则，而67岁已超过64周岁的上限，无法重新投保。建议咨询MSH客服看看是否有针对老客户的其他衔接方案，或者考虑其他适合老年人的保险产品。这也提醒我们：一旦投保后尽量不要断保，否则超龄后可能再也买不回来了。 [page_1: block_3]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 父亲67岁, 曾投保但断保超过一年→不再适用续保规则",
+        "Hop2: 查投保规则→首次投保年龄上限为64周岁",
+        "Hop3: 续保至99岁需要连续续保不断档",
+        "Hop4: 断保后重新投保=按首次投保处理→67岁>64岁→无法投保"
+      ],
+      "evaluation": {
+        "coverage_complete": false,
+        "budget_ok": null,
+        "conflict_detected": true,
+        "feasible": false
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "等待用户确认"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "隐式链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(查计划书→住院30天等待期) -> Hop2(骑车摔伤=意外伤害→查计划书→意外伤害不适用等待期) -> Hop3(查门诊保障明细→意外门诊24h急诊+30日门诊全额理赔) -> Hop4(结论→急诊和复查均可报销,App理赔)",
+      "难度": "困难",
+      "Evidence": [
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_2",
+          "block_ids": [
+            "block_3"
+          ],
+          "KG_nodes": [
+            "Concept:住院30天等待期;意外伤害除外"
+          ]
+        },
+        {
+          "source_doc": "门诊保障明细",
+          "page_id": "page_18",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:意外门诊紧急治疗;意外后24h急诊+30日内门诊全额理赔"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_25",
+          "block_ids": [
+            "block_5"
+          ],
+          "KG_nodes": [
+            "Concept:理赔可通过App在线提交"
+          ]
+        }
+      ],
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "rule_reasoning",
+      "user_query": "我上周刚买的你们MSH医疗险，保单还没捂热乎呢。结果前天晚上下班骑电动车回家，雨天路滑摔了一跤，手腕撑地的时候咔嚓一声，去急诊一查是桡骨骨折，打了石膏，医生还开了两周后的复查。我知道一般买完保险有个等待期，住院要等满30天。但我这个摔伤能马上报吗？急诊和后续复查换药能报销吗？还是得等30天以后才能用？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": []
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {
+        "policy_active": true,
+        "days_active": 7
+      }
+    },
+    "output": {
+      "advisor_response": "您不用担心——虽然住院确实有30天等待期，但意外伤害不适用等待期规则，购买后即刻生效。您骑车摔伤属于意外伤害，所以急诊的石膏固定治疗可以全额理赔。后续的复查换药也属于意外门诊紧急治疗范围——意外发生后24小时内的急诊和30日内的门诊治疗都在保障范围内。请保留好急诊病历和发票，通过MSH App在线提交理赔即可。保险买了不到一周就派上用场，说明您的保障意识还是很好的！ [page_2: block_3]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查计划书→住院有30天等待期,正常治疗需等满",
+        "Hop2: 骑车摔伤=意外伤害→查计划书→意外伤害不适用等待期,即买即生效",
+        "Hop3: 查门诊保障明细→意外门诊紧急治疗:意外后24h急诊+30日内门诊全额理赔",
+        "Hop4: 结论→急诊石膏可报销,复查换药在30日门诊范围内也可报销"
+      ],
+      "evaluation": {
+        "coverage_complete": true,
+        "budget_ok": null,
+        "conflict_detected": false,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "等待用户确认"
+    }
+  },
+  {
+    "metadata": {
+      "题型分类": "隐式链式多跳推理题",
+      "依赖模态": "text",
+      "逻辑推理链": "Hop1(查福利表→全球保障覆盖全球) -> Hop2(查计划书→住院需事先授权) -> Hop3(查服务手册→紧急情况48h内可补授权) -> Hop4(查计划书条款→妊娠费用需确认保障范围) -> Hop5(综合→地理OK/可补授权/妊娠需核实)",
+      "难度": "困难",
+      "Evidence": [
+        {
+          "source_doc": "福利表",
+          "page_id": "page_1",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:全球保障=全球任何国家和地区"
+          ]
+        },
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_4",
+          "block_ids": [
+            "block_13"
+          ],
+          "KG_nodes": [
+            "Concept:住院需事先授权"
+          ]
+        },
+        {
+          "source_doc": "服务手册链接（点击可查看）",
+          "page_id": "page_26",
+          "block_ids": [
+            "block_0"
+          ],
+          "KG_nodes": [
+            "Concept:紧急情况48小时内可补办授权"
+          ]
+        },
+        {
+          "source_doc": "2024MSH精选个人全球医疗保险计划书",
+          "page_id": "page_2",
+          "block_ids": [
+            "block_6"
+          ],
+          "KG_nodes": [
+            "Concept:免责条款;妊娠相关费用需确认"
+          ]
+        }
+      ],
+      "_suff_class": "A",
+      "_discount": 1.0,
+      "_deductible_disc": 0
+    },
+    "input": {
+      "task_type": "conflict_detection",
+      "user_query": "我买的是你们全球保障，现在怀孕七个多月了。公司临时派我去伦敦出差一周，我想着月份不算特别大就答应了。结果刚到伦敦第二天晚上突然见红了，赶紧叫救护车去了当地医院的产科急诊，医生说有早产征兆，让我马上住院保胎。当时情况太紧急了，半夜三四点我根本顾不上联系你们保险公司。现在人还在伦敦的医院躺着。我就想问：第一，我在国外住院这费用能报吗？第二，我当时没来得及跟你们说就直接住院了，会不会因为这个就不给报了？",
+      "kg_context": {
+        "candidate_products": [],
+        "hard_rules": []
+      },
+      "user_profile": {},
+      "financial_profile": {},
+      "requirements": {},
+      "preferences": {},
+      "constraints": {},
+      "current_state": {
+        "pregnant": true,
+        "gestation_weeks": 29,
+        "location": "伦敦",
+        "emergency": true
+      }
+    },
+    "output": {
+      "advisor_response": "首先请您放心，全球保障覆盖全球任何国家和地区，您在伦敦的治疗在地理范围上是没有问题的。关于最关键的事先授权问题：正常住院确实需要事先获得授权，但您的突发见红、早产征兆属于紧急医疗情况，可以在入院后48小时内补办授权手续，不会因为没有提前联系就拒赔。但有一点需要提醒您注意：您需要核实保单中关于妊娠和分娩相关费用的保障条款——某些选择性或常规的孕期检查、以及部分妊娠并发症可能在免责条款中有特殊规定。建议您尽快联系MSH 24小时客服热线补办授权并确认具体保障范围。 [page_4: block_13]",
+      "recommended_bundle_ids": [],
+      "financial_calculation": {
+        "total_premium": 0,
+        "premium_breakdown": {}
+      },
+      "reasoning": [
+        "Hop1: 查福利表→全球保障=全球任何国家和地区→伦敦在范围内",
+        "Hop2: 查计划书→住院需事先授权→但半夜紧急见红属于紧急情况",
+        "Hop3: 查服务手册→紧急情况可在入院48小时内补办授权→不会被拒赔",
+        "Hop4: 查计划书免责条款→妊娠相关费用需确认是否在保障范围内",
+        "Hop5: 综合→地理范围OK/授权可补办/妊娠条款需核实"
+      ],
+      "evaluation": {
+        "coverage_complete": false,
+        "budget_ok": null,
+        "conflict_detected": true,
+        "feasible": true
+      },
+      "missing_requirements": [],
+      "tradeoffs": [],
+      "next_action": "等待用户确认"
+    }
+  }
+]

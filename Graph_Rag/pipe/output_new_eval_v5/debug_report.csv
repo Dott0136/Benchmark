@@ -1,0 +1,39 @@
+﻿item_index,severity,error_type,detail,fix_suggestion,user_query_preview,task_type
+9,critical,数学不一致,"数学不一致: total_premium=17572, breakdown_sum=18497",请检查并修复,我今年22岁，住在南京，想买个国内港澳台都能用的医疗险，不要昂贵医院的那种，主要是住院加门诊，再加个...,bundle_generation
+10,critical,数学不一致,"数学不一致: total_premium=9604, breakdown_sum=12805",请检查并修复,我今年38岁，住在武汉，想买个出国也能用的医疗险，想去和睦家那种私立，主要是住院，选那个自己先掏1万...,bundle_generation
+11,critical,数学不一致,"数学不一致: total_premium=12806, breakdown_sum=31100",请检查并修复,我今年46岁，住在上海，想买个国内港澳台都能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要...,bundle_generation
+15,critical,数学不一致,"数学不一致: total_premium=21727, breakdown_sum=45815",请检查并修复,我今年27岁，住在杭州，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+16,critical,数学不一致,"数学不一致: total_premium=19942, breakdown_sum=20992",请检查并修复,我今年52岁，住在广州，想买个国内港澳台都能用的医疗险，想去和睦家那种私立，主要是住院，我们一家2口...,bundle_generation
+18,critical,数学不一致,"数学不一致: total_premium=11034, breakdown_sum=27585",请检查并修复,我今年60岁，住在北京，想买个国内港澳台都能用的医疗险，不要昂贵医院的那种，主要是住院，选那个自己先...,bundle_generation
+20,critical,数学不一致,"数学不一致: total_premium=10289, breakdown_sum=26305",请检查并修复,我今年41岁，住在长沙，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+22,critical,数学不一致,"数学不一致: total_premium=35327, breakdown_sum=37186",请检查并修复,我今年56岁，住在西安，想买个全球哪里都能用的医疗险，想去和睦家那种私立，主要是住院，我们一家2口人...,bundle_generation
+23,critical,数学不一致,"数学不一致: total_premium=5373, breakdown_sum=13049",请检查并修复,我今年24岁，住在青岛，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+24,critical,数学不一致,"数学不一致: total_premium=22400, breakdown_sum=51984",请检查并修复,我今年35岁，住在北京，想买个国内港澳台都能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要...,bundle_generation
+25,critical,数学不一致,"数学不一致: total_premium=10831, breakdown_sum=26305",请检查并修复,我今年40岁，住在成都，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+26,critical,数学不一致,"数学不一致: total_premium=17626, breakdown_sum=41714",请检查并修复,我今年28岁，住在广州，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+27,critical,数学不一致,"数学不一致: total_premium=12166, breakdown_sum=31100",请检查并修复,我今年45岁，住在杭州，想买个国内港澳台都能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要...,bundle_generation
+28,critical,数学不一致,"数学不一致: total_premium=25063, breakdown_sum=53827",请检查并修复,我今年32岁，住在天津，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+29,critical,数学不一致,"数学不一致: total_premium=20741, breakdown_sum=48134",请检查并修复,我今年38岁，住在武汉，想买个国内港澳台都能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要...,bundle_generation
+30,critical,数学不一致,"数学不一致: total_premium=15800, breakdown_sum=38374",请检查并修复,我今年50岁，住在深圳，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+31,critical,数学不一致,"数学不一致: total_premium=11697, breakdown_sum=28409",请检查并修复,我今年42岁，住在北京，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+32,critical,数学不一致,"数学不一致: total_premium=36310, breakdown_sum=94622",请检查并修复,我今年55岁，住在成都，想买个国内港澳台都能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要...,bundle_generation
+33,critical,数学不一致,"数学不一致: total_premium=4998, breakdown_sum=12137",请检查并修复,我今年22岁，住在苏州，想买个国内港澳台都能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要...,bundle_generation
+34,critical,数学不一致,"数学不一致: total_premium=37733, breakdown_sum=84683",请检查并修复,我今年48岁，住在广州，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+35,critical,数学不一致,"数学不一致: total_premium=6584, breakdown_sum=15989",请检查并修复,我今年33岁，住在杭州，想买个国内港澳台都能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要...,bundle_generation
+36,critical,数学不一致,"数学不一致: total_premium=61250, breakdown_sum=147568",请检查并修复,我今年60岁，住在北京，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+37,critical,数学不一致,"数学不一致: total_premium=4585, breakdown_sum=20245",请检查并修复,我今年39岁，住在南京，想买个国内港澳台都能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要...,bundle_generation
+38,critical,数学不一致,"数学不一致: total_premium=10831, breakdown_sum=26305",请检查并修复,我今年43岁，住在武汉，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+39,critical,数学不一致,"数学不一致: total_premium=19973, breakdown_sum=40688",请检查并修复,我今年26岁，住在深圳，想买个国内港澳台都能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要...,bundle_generation
+40,critical,数学不一致,"数学不一致: total_premium=37778, breakdown_sum=90651",请检查并修复,我今年54岁，住在长沙，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+42,critical,数学不一致,"数学不一致: total_premium=39236, breakdown_sum=52315",请检查并修复,我今年61岁，住在西安，想买个全球哪里都能用的医疗险，想去和睦家那种私立，主要是住院，选那个自己先掏...,bundle_generation
+47,critical,数学不一致,"数学不一致: total_premium=26092, breakdown_sum=66702",请检查并修复,我今年64岁，住在苏州，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+52,critical,数学不一致,"数学不一致: total_premium=49429, breakdown_sum=113087",请检查并修复,我今年58岁，住在西安，想买个出国也能用的医疗险，公立私立都行，不太确定要不要含那种贵的，主要是住院...,bundle_generation
+53,critical,数学不一致,"数学不一致: total_premium=3926, breakdown_sum=7139",请检查并修复,g个自己先...,bundle_generation
+72,critical,医院档次模糊但只给出单一方案，未穷举含/,医院档次模糊但只给出单一方案，未穷举含/不含昂贵医院选项,请检查并修复,"我40岁住北京，现在买的大中华增强保障住院险（含昂贵）年保费15,541元，感觉有点贵。能不能选个自...",plan_repair
+73,critical,医院档次模糊但只给出单一方案，未穷举含/,医院档次模糊但只给出单一方案，未穷举含/不含昂贵医院选项,请检查并修复,"我35岁住上海，现在买的国际增强保障住院险（含昂贵）年保费8,963元，感觉有点贵。能不能选个自己先...",plan_repair
+74,critical,医院档次模糊但只给出单一方案，未穷举含/,医院档次模糊但只给出单一方案，未穷举含/不含昂贵医院选项,请检查并修复,"我50岁住广州，现在买的大中华增强保障住院险（含昂贵）年保费20,992元，感觉有点贵。能不能选个自...",plan_repair
+75,critical,医院档次模糊但只给出单一方案，未穷举含/,医院档次模糊但只给出单一方案，未穷举含/不含昂贵医院选项,请检查并修复,"我30岁住成都，现在买的国际增强保障住院险（含昂贵）年保费10,114元，感觉有点贵。能不能选个自己...",plan_repair
+76,critical,医院档次模糊但只给出单一方案，未穷举含/,医院档次模糊但只给出单一方案，未穷举含/不含昂贵医院选项,请检查并修复,"我45岁住杭州，现在买的大中华增强保障住院险（含昂贵）年保费18,294元，感觉有点贵。能不能选个自...",plan_repair
+77,critical,医院档次模糊但只给出单一方案，未穷举含/,医院档次模糊但只给出单一方案，未穷举含/不含昂贵医院选项,请检查并修复,"我55岁住深圳，现在买的国际增强保障住院险（含昂贵）年保费27,889元，感觉有点贵。能不能选个自己...",plan_repair
+78,critical,医院档次模糊但只给出单一方案，未穷举含/,医院档次模糊但只给出单一方案，未穷举含/不含昂贵医院选项,请检查并修复,"我38岁住武汉，现在买的大中华增强保障住院险（含昂贵）年保费8,336元，感觉有点贵。能不能选个自己...",plan_repair
+79,critical,医院档次模糊但只给出单一方案，未穷举含/,医院档次模糊但只给出单一方案，未穷举含/不含昂贵医院选项,请检查并修复,"我42岁住南京，现在买的国际增强保障住院险（含昂贵）年保费10,831元，感觉有点贵。能不能选个自己...",plan_repair

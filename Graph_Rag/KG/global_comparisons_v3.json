@@ -1,0 +1,30 @@
+[
+  {
+    "subject_A": "MSH精选_大中华增强保障",
+    "subject_B": "MSH精选_国际增强保障",
+    "boundary_rule": "保障区域不同：大中华仅覆盖中国大陆及港澳台，国际覆盖范围更广。",
+    "source_doc": "费率表",
+    "source_chunk": "page_1:block_0"
+  },
+  {
+    "subject_A": "MSH精选_国际增强保障",
+    "subject_B": "MSH精选_全球保障",
+    "boundary_rule": "保障区域不同：国际排除部分国家/地区，全球覆盖全球。全球保障不区分医院类型选项。",
+    "source_doc": "费率表",
+    "source_chunk": "page_1:block_0"
+  },
+  {
+    "subject_A": "仅住院保费",
+    "subject_B": "门诊&住院保费",
+    "boundary_rule": "保障范围不同：仅住院只覆盖住院费用；门诊&住院同时覆盖门诊和住院（0免赔额）。",
+    "source_doc": "费率表",
+    "source_chunk": "page_1:block_0"
+  },
+  {
+    "subject_A": "可选补充健享包",
+    "subject_B": "仅住院保费",
+    "boundary_rule": "健享包仅适用于门诊+住院计划，不可附加于仅住院计划。",
+    "source_doc": "费率表",
+    "source_chunk": "page_1:block_0"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "Standardized_Topic": "投保人及被保险人信息填写",
+  "Core_Entities": ["投保人", "主被保险人", "附属被保险人"],
+  "Comparison_Dimensions": ["个人信息填写要求", "联系方式", "其他医疗保险情况"],
+  "Exclusion_Tags": ["不含理赔流程", "非保单条款"]
+}

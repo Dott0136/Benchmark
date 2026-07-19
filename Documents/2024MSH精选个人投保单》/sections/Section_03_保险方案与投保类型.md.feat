@@ -1,0 +1,6 @@
+{
+  "Standardized_Topic": "保险方案与投保类型",
+  "Core_Entities": ["补充健康包", "免赔额选项", "投保类型"],
+  "Comparison_Dimensions": ["医院覆盖范围", "住院/门诊选择", "争议解决方案"],
+  "Exclusion_Tags": ["排除不同补充健康包", "非个人付款"]
+}

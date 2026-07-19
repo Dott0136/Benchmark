@@ -1,0 +1,6 @@
+{
+  "Standardized_Topic": "个人健康险投保规则",
+  "Core_Entities": ["首次投保年龄", "续保最高年龄", "职业类别要求", "体检要求", "居住要求"],
+  "Comparison_Dimensions": ["投保人数限制", "等待期", "生效日", "退保规则"],
+  "Exclusion_Tags": ["不含牙科", "非门诊"]
+}

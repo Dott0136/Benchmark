@@ -1,0 +1,6 @@
+{
+  "Standardized_Topic": "入保材料提交",
+  "Core_Entities": ["申请表", "身份证/护照复印件", "原件寄送"],
+  "Comparison_Dimensions": ["文件类型", "提交方式"],
+  "Exclusion_Tags": ["电子版提交"]
+}
